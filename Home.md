@@ -1,0 +1,2 @@
+These wiki pages contain information for those wishing to get involved in the project, exclusively. The recommendation text instead can be found at the project website:
+http://ckeditor.github.io/editor-recommendations/
