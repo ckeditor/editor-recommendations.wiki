@@ -15,4 +15,4 @@ The proper caption should be preceded by following code:
 <b>Fig. <number></b>
 ```
 
-where `<number>` is the next natural number that later would be used to reference that figure inside "Sources of images" section.
+where `<number>` is the next natural number that later would be used to reference that figure inside ["Sources of Figures" section](References#sources-of-figures).
