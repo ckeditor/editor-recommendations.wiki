@@ -33,7 +33,7 @@ To link the reference from inside the draft, use the following template (derived
 Some content with reference<sup>[[1](#ref1)]</sup>.
 ```
 
-## Sources of images
+## Sources of Figures
 
 That section is a numbered list of sources of all figures used in other places of the draft. The [basic rules for bibliography](#rules) should be used to construct reference.
 
