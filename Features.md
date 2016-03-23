@@ -143,26 +143,4 @@ Although this feature SHOULD be called "Important" or "Strong Importance", for h
 
 ### References
 
-That section is a numbered list of references used in other places of draft. The basic rules for bibliography should be used to construct reference:
-
-```
-Author, _Title of resource_
-```
-
-If title of resource and author are not known, description of that resource could be used.
-
-Reference should be also linked to proper resource.
-
-The reference should be also linkable from other places in the draft. The best way to do it is to at empty link with `[id]` attribute inside list item.
-
-Example:
-
-```
-1. <a id="ref1"></a>[`strong` element definition in HTML5 standard](http://www.w3.org/TR/html5/text-level-semantics.html#the-strong-element)
-```
-
-To place reference inside text, use link with superscript (Wikipedia convention):
-
-```
-Some content with reference<sup>[[1](#ref1)]</sup>.
-```
+That section is a numbered list of [references](References#references) used in other places of draft.
