@@ -137,6 +137,6 @@ Example:
 * Some private messages might require a subject line; this is, however, environment-specific. The subject line is intended to accurately summarise the content of the message.
 ```
 
-### Sources of images & references
+### Sources of figures & references
 
 That section contains [sources of figures](References#sources-of-figures) and [references](References#references) used in the draft.
