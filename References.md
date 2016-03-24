@@ -1,7 +1,7 @@
 Most of the drafts include two sections that are devoted to store references:
 
 * [**References**](#references)
-* [**Source of Images**](#sources-of-images)
+* [**Source of Figures**](#sources-of-figures)
 
 ## Rules
 
@@ -15,7 +15,7 @@ If title of resource and author are not known, description of that resource coul
 
 Reference should be also linked to proper resource.
 
-The reference should be also linkable from other places in the draft. The best way to do it is to at empty link with `[id]` attribute inside list item.
+The reference should be also linkable from other places in the draft. The best way to do it is to at empty link with `[id]` attribute inside list item. The pattern for that attribute will vary across different types of references.
 
 Example:
 
@@ -33,8 +33,12 @@ To link the reference from inside the draft, use the following template (derived
 Some content with reference<sup>[[1](#ref1)]</sup>.
 ```
 
+The pattern for the link's `[id]` attribute is `ref<number>`.
+
 ## Sources of Figures
 
 That section is a numbered list of sources of all figures used in other places of the draft. The [basic rules for bibliography](#rules) should be used to construct reference.
 
-To link the figure with its soure, use [proper figure markup](Figures). 
+To link the figure with its source, use [proper figure markup](Figures).
+
+The pattern for the link's `[id]` attribute is `fig-ref<number>`. 
