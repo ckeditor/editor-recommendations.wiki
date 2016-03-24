@@ -1,7 +1,9 @@
 Figures are inserted via  [Jekyll's `{% include %}` tag](https://jekyllrb.com/docs/templates/#includes):
 
+At the moment there is only one type of figure: thumbnail. It can be included into the draft using the following template:
+
 ```
-{% include thumbnail.html src="use_case/bogus/fig-1-thumbnail.png" full="use_case/bogus/fig-1.png" alt="An example of a simple figure." caption="<b>Fig. 1:</b> A basic figure." %}
+{% include figure/thumbnail.html src="use_case/bogus/fig-1-thumbnail.png" full="use_case/bogus/fig-1.png" alt="An example of a simple figure." caption="A basic figure." %}
 ```
 
 * `src` is the URL of the thumbnail image.
@@ -9,10 +11,10 @@ Figures are inserted via  [Jekyll's `{% include %}` tag](https://jekyllrb.com/do
 * `alt` is the `[alt]` attribute of the image (that should be created according to [HTML5 requirements for `[alt]` attribute](https://www.w3.org/TR/html5/embedded-content-0.html#alt)).
 * `caption` is the caption for the thumbnail.
 
-The proper caption should be preceded by following code:
+The caption will be preceded by following code:
 
 ```
 <b>Fig. <number></b>
 ```
 
-where `<number>` is the next natural number that later would be used to reference that figure inside ["Sources of Figures" section](References#sources-of-figures).
+where `<number>` is the next natural number that later could be used to reference that figure inside ["Sources of Figures" section](References#sources-of-figures).
